@@ -1,0 +1,65 @@
+Create and manage Redux store and slices = npm install react-redux
+Connect Redux with React components = npm install @reduxjs/toolkit
+
+
+------------------ unctions from @reduxjs/toolkit ------------------
+
+
+  Function	                 Purpose
+configureStore()	-  Creates the Redux store
+createSlice()	    -  Creates a slice with state and reducers
+createReducer()	    -  Creates reducer logic
+createAction()	    -  Creates action creators
+
+
+
+------------------ Functions from react-redux ------------------
+
+  Function	                 Purpose
+Provider	     -    Makes Redux store available throughout React
+useDispatch()  -   Sends an action to Redux
+useSelector()  -   Reads data from Redux store
+
+
+
+------------------ Important Redux terminology ------------------
+
+
+Term						Definition
+Store	  -		Central place where application state is maintained
+State	  -		Current data stored in Redux
+Slice	  -		A particular section of the Redux state
+Reducer	  -		Function that defines how state changes
+Action	  -		An instruction describing what happened
+Dispatch  -		Sends an action to the store
+Selector  -		Reads specific data from the store
+Payload	  -		Data sent along with an action
+
+
+
+
+store.js = Central location where all slices are combined.
+
+slices  = Contain details about the functions
+
+main.jsx – Provides the Redux store to the entire React application.
+
+
+
+
+
+Remember these three: 
+
+useSelector()
+READ
+Reads data from Redux.
+
+
+useDispatch()
+UPDATE
+Sends actions to Redux.
+
+
+createSlice()
+DEFINE
+Defines state and the functions that update it.

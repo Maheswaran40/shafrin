@@ -9,7 +9,7 @@ connectDB()
 
 const cors = require("cors")
 app.use(cors({
-    origin: "http://localhost:5174",
+    origin: "http://localhost:5173",
     credentials: true
 }))
 
@@ -17,6 +17,9 @@ app.use(express.json())
 
 const route = require("./routes/userRoutes")
 app.use("/api",route)
+
+const productRoute = require("./routes/productRoutes")
+app.use("/api",productRoute)
 
 // REST API  [http]  get , post , put , delete
 

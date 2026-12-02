@@ -1,0 +1,26 @@
+********* Pabbly connect with telegram bot *********
+
+
+1.Create Pabbly Account 
+2.Sign-in and Choose Pabbly connect [Access Now]
+3.Create Folder  : In Dashboard , You see the Option Create Folder 
+4.Craete Trigger : click workflow button {create from scratch} , give workflow name and folder name 
+5.workflow       : Add trigger {webhook by Pabbly}
+6.Choose app     : select Telegram Bot
+7.App Event      : Send a text Message or reply and click connect .
+8.After connected you will see lot of input box to fill.
+9.First Input box is Chat ID 
+|
+|-----------------so we need to create Telegram Bot First
+    1.Go to telegram . Seach BotFather
+    2. You will se verified chat open it. click start and send message [/newbot]
+    3.give chant name and username you want.
+    4.it will be create the bot and give you to the Token. [copy that] 
+    5.open browser place this url [https://api.telegram.org/botYOUR-BOT-TOKEN/getMe]
+    6.you will got the chatID . [copy that]
+    7. place the id into pabbly input.
+
+10.Text Message what you want to send
+11.After all the input box are optional. so [Leave it]
+12.save and send Test request . 
+13.Go to the chatbot you created . you will see the message....

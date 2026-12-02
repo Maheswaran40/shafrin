@@ -1,6 +1,10 @@
 import { useState } from "react"
 import axios from "axios"
+import { useNavigate } from "react-router-dom"
 function Signup() {
+
+
+    let naviagte = useNavigate()
 
     let SIGNUP_API = "http://localhost:3000/api/adduser"
 
@@ -14,6 +18,7 @@ function Signup() {
             e.preventDefault()
             await axios.post(SIGNUP_API, { userName, userEmail, userPassword })
             console.log("signup function working");
+            naviagte("/")
             
         }
         catch(err){

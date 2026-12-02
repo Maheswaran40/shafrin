@@ -101,6 +101,7 @@ async function getData(req, res) {
     try {
         let data = await userModel.find()
         res.status(200).send(data)
+        
     }
     catch (err) {
         console.log("getuser function not working", err.message)
